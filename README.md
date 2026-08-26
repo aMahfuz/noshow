@@ -75,7 +75,7 @@ in DAX.
 ## Dashboard
 
 Two pages, built in Power BI Desktop on top of the BigQuery model above
-(full PDF export: ./dashboard/noshow_dashboard.pdf).
+(full PDF export: (./dashboard/noshow_dashboard.pdf)).
 
 ### Overview
 
